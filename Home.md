@@ -12,9 +12,9 @@
 
 ## 1 ממ"נים
 
-### 1.1 [ממ"ן 11](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/%D7%9E%D7%9E%22%D7%9F-11)
+### 1.1 [ממ"ן 11](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/1.1-%D7%9E%D7%9E%22%D7%9F-11)
 
-### 1.2 [ממ"ן 12](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/%D7%9E%D7%9E%22%D7%9F-12)
+### 1.2 [ממ"ן 12](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/1.2-%D7%9E%D7%9E%22%D7%9F-12)
 
 
 </div>
