@@ -4,9 +4,13 @@
 
 ### כאן נרכז דברים חשובים עבור התרגילים בקורס
 
+## כללי
+
 ### 0 [נקודות כלליות](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA-%D7%9B%D7%9C%D7%9C%D7%99%D7%95%D7%AA)
 
 ### 0.1 [תנאים](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/0.1-%D7%AA%D7%A0%D7%90%D7%99%D7%9D)
+
+## ממ"נים
 
 ### 1.1 [ממ"ן 11](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/%D7%9E%D7%9E%22%D7%9F-11)
 
