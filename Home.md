@@ -6,7 +6,7 @@
 
 ## 0 כללי
 
-### 0.1 [נקודות כלליות](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA-%D7%9B%D7%9C%D7%9C%D7%99%D7%95%D7%AA)
+### 0.1 [נקודות כלליות](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/0.1-%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA-%D7%9B%D7%9C%D7%9C%D7%99%D7%95%D7%AA)
 
 ### 0.2 [תנאים](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/0.2-%D7%AA%D7%A0%D7%90%D7%99%D7%9D)
 
