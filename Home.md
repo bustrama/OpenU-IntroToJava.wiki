@@ -11,6 +11,8 @@
 
 ### 0.2 [תנאים](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/0.2-%D7%AA%D7%A0%D7%90%D7%99%D7%9D)
 
+### 0.2 [תיעוד API](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/0.3-%D7%9B%D7%AA%D7%99%D7%91%D7%AA-API)
+
 ## 1 ממ"נים
 
 ### 1.1 [ממ"ן 11](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/1.1-%D7%9E%D7%9E%22%D7%9F-11)
