@@ -5,6 +5,8 @@
 ### דברים חשובים עבור התרגילים בקורס <br> וסתם דברים חשובים
 ### [להוספת תוכן כתבו לנו](https://goo.gl/forms/zIEpjH4SgIlS3kzk2)
 
+## [טסטרים](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/*-%D7%98%D7%A1%D7%98%D7%A8%D7%99%D7%9D)
+
 ## 0 כללי
 
 ### 0.1 [נקודות כלליות](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/0.1-%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA-%D7%9B%D7%9C%D7%9C%D7%99%D7%95%D7%AA)
