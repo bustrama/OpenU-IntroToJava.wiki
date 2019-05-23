@@ -6,11 +6,13 @@
 
 ### [להוספת תוכן כתבו לנו](https://goo.gl/forms/zIEpjH4SgIlS3kzk2)
 
-## [טסטרים](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/*-%D7%98%D7%A1%D7%98%D7%A8%D7%99%D7%9D)
+## בונוסים
 
-## [חומרים לתרגול](https://github.com/BuStRaMa/OpenU-IntroToJava/tree/master/%D7%9C%D7%AA%D7%A8%D7%92%D7%95%D7%9C)
+### [טסטרים](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/*-%D7%98%D7%A1%D7%98%D7%A8%D7%99%D7%9D)
 
-## [פתרונות לממ"נים (שהוגשו)](http://bit.ly/2KdCP5V)
+### [חומרים לתרגול](https://github.com/BuStRaMa/OpenU-IntroToJava/tree/master/%D7%9C%D7%AA%D7%A8%D7%92%D7%95%D7%9C)
+
+### [פתרונות לממ"נים (שהוגשו)](http://bit.ly/2KdCP5V)
 
 ## 0 כללי
 
