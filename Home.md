@@ -14,6 +14,8 @@
 
 ### [פתרונות לממ"נים (שהוגשו)](https://github.com/BuStRaMa/OpenU-IntroToJava/tree/master/Maman)
 
+### [ריכוז חינמים לסטודנטים](https://github.com/BuStRaMa/OpenU-IntroToJava/tree/master/Freebies)
+
 ## 0 כללי
 
 ### 0.1 [נקודות כלליות](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/0.1-%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA-%D7%9B%D7%9C%D7%9C%D7%99%D7%95%D7%AA)
