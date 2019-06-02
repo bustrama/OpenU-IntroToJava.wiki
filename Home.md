@@ -32,6 +32,8 @@
 
 ### 1.3 [ממ"ן 13](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/1.3-%D7%9E%D7%9E%22%D7%9F-13)
 
+### 1.5 [ממ"ן 15](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/1.5-%D7%9E%D7%9E%22%D7%9F-15)
+
 <br>
 שליטה מרחוק: <br>
 
