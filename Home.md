@@ -6,6 +6,8 @@
 
 ### להוספת תוכן, שלחו לי מייל [github@bustrama.com](mailto:github@bustrama.com)
 
+### [ריכוז דברים חינמיים לסטודנטים](https://github.com/BuStRaMa/OpenU-IntroToJava/tree/master/Freebies)
+
 ## בונוסים
 
 ### [טסטרים](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/*-%D7%98%D7%A1%D7%98%D7%A8%D7%99%D7%9D)
@@ -14,7 +16,7 @@
 
 ### [פתרונות לממ"נים (שהוגשו)](https://github.com/BuStRaMa/OpenU-IntroToJava/tree/master/Maman)
 
-### [ריכוז חינמים לסטודנטים](https://github.com/BuStRaMa/OpenU-IntroToJava/tree/master/Freebies)
+
 
 ## 0 כללי
 
