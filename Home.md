@@ -12,10 +12,11 @@
 
 ### [טסטרים](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/*-%D7%98%D7%A1%D7%98%D7%A8%D7%99%D7%9D)
 
+### 0.5 [IntelliJ](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/IntelliJ)
+
 ### [חומרים לתרגול](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/%D7%97%D7%95%D7%9E%D7%A8-%D7%9C%D7%AA%D7%A8%D7%92%D7%95%D7%9C)
 
 ### [פתרונות לממ"נים (שהוגשו)](https://github.com/BuStRaMa/OpenU-IntroToJava/tree/master/Maman)
-
 
 
 ## 0 כללי
@@ -26,7 +27,6 @@
 
 ### 0.3 [תיעוד API](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/0.3-%D7%9B%D7%AA%D7%99%D7%91%D7%AA-API)
 
-### 0.5 [IntelliJ](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/0.5-IntelliJ)
 
 ## 1 ממ"נים
 
