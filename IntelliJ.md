@@ -37,6 +37,6 @@ Ctrl + Shift + L - ארגון הקוד בצורה אוטומטית
 
 Shift + F6 - נלחץ כאשר אנו עומדים על משתנה מסוים שנרצה לשנות את השם של כל המופעים שלו
 
-Shift + F9 - Debug
+Debug - Shift + F9
 
-Shift + F10 - Run
+Run - Shift + F10
