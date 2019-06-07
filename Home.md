@@ -6,7 +6,7 @@
 
 ### להוספת תוכן, שלחו לי מייל [github@bustrama.com](mailto:github@bustrama.com)
 
-### [ריכוז דברים חינמיים לסטודנטים](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/0.5-%D7%97%D7%99%D7%A0%D7%9E%D7%99%D7%9D)
+### [ריכוז דברים חינמיים לסטודנטים](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/%D7%97%D7%99%D7%A0%D7%9E%D7%99%D7%9D)
 
 ## בונוסים
 
