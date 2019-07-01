@@ -18,7 +18,7 @@
 
 ### [IntelliJ](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/IntelliJ)
 
-### [פתרונות לממ"נים (שהוגשו)](https://github.com/BuStRaMa/OpenU-IntroToJava/tree/master/Maman)
+### [פתרונות לממ"נים](https://github.com/BuStRaMa/OpenU-IntroToJava/tree/master/Maman)
 
 
 ## 0 כללי
