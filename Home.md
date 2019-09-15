@@ -27,8 +27,6 @@
 
 ## בונוסים
 
-### [סיכומים של עדן](https://github.com/BuStRaMa/OpenU-IntroToJava/tree/master/Eden's%20Summaries)
-
 ### [חומרים לתרגול](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/%D7%97%D7%95%D7%9E%D7%A8-%D7%9C%D7%AA%D7%A8%D7%92%D7%95%D7%9C)
 
 ### [IntelliJ](https://github.com/BuStRaMa/OpenU-IntroToJava/wiki/IntelliJ)
